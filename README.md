@@ -18,7 +18,7 @@ A Django-based replica scaffold for a water utility portal similar to mWater.
    ```powershell
    python -m pip install -r requirements.txt
    ```
-3. Configure MySQL environment variables:
+<!-- 3. Configure MySQL environment variables:
    ```powershell
    $env:MYSQL_DATABASE = 'mwash'
    $env:MYSQL_USER = 'root'
@@ -26,7 +26,7 @@ A Django-based replica scaffold for a water utility portal similar to mWater.
    $env:MYSQL_HOST = '127.0.0.1'
    $env:MYSQL_PORT = '3306'
    $env:DJANGO_DEBUG = 'True'
-   ```
+   ``` -->
 4. Run migrations:
    ```powershell
    python manage.py migrate
